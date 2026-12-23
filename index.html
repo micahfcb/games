@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffc928" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1147" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Micah Games">
+<meta name="description" content="All of Micah's games in one place, newest first.">
+<title>Micah's Games</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<!-- assets:start (written by scripts/stamp.js: run npm run stamp) -->
+<meta name="build" content="0f50112d">
+<script type="importmap">
+{
+  "imports": {
+    "./js/extras.js": "./js/extras.js?v=6d377241ac",
+    "./js/games.js": "./js/games.js?v=f0cd8c9ee5",
+    "./js/github.js": "./js/github.js?v=a394335600",
+    "./js/main.js": "./js/main.js?v=8a02626cf2",
+    "./js/shell.js": "./js/shell.js?v=8fc6183126",
+    "./js/store.js": "./js/store.js?v=8715cfbac7"
+  }
+}
+</script>
+<link rel="stylesheet" href="./styles.css?v=db76fe45eb">
+<link rel="modulepreload" href="./js/extras.js?v=6d377241ac">
+<link rel="modulepreload" href="./js/games.js?v=f0cd8c9ee5">
+<link rel="modulepreload" href="./js/github.js?v=a394335600">
+<link rel="modulepreload" href="./js/shell.js?v=8fc6183126">
+<link rel="modulepreload" href="./js/store.js?v=8715cfbac7">
+<script type="module" src="./js/main.js?v=8a02626cf2"></script>
+<!-- assets:end -->
+</head>
+<body>
+<div class="app">
+  <main class="screen" id="main">
+    <h1 class="title">Micah’s Games</h1>
+    <ul class="games" id="games"></ul>
+    <p class="status" id="status" role="status"></p>
+    <p class="build-label" data-build-label></p>
+  </main>
+</div>
+<noscript>This page needs JavaScript to list the games.</noscript>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "games",
+  "description": "All of Micah's games in one place, newest first.",
+  "private": true,
+  "type": "module",
+  "ghpApp": {
+    "tier": 1,
+    "owner": "micahfcb"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "stamp": "node scripts/stamp.js",
+    "serve": "python3 -m http.server ${PORT:-5190} --bind 127.0.0.1",
+    "icons": "sh scripts/icons.sh"
+  }
+}
