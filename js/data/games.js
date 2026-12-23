@@ -12,7 +12,7 @@ export const GAMES = [
   {
     "name": "orbit-outlaws",
     "title": "Orbit Outlaws",
-    "description": "Steer a rocket car through 12 space arenas, bump your rivals and stay in orbit.",
+    "description": "Space bumper cars: pick one of 8 cars, ram your rivals and stay in orbit across 12 arenas.",
     "url": "https://micahfcb.github.io/orbit-outlaws/",
     "cover": "covers/orbit-outlaws-abb01518.webp",
     "made": "2026-12-21",
