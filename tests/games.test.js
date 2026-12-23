@@ -2,33 +2,27 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { GAMES } from '../js/data/games.js';
-import { dateLine, dayName } from '../js/games.js';
+import { madeOn, step } from '../js/games.js';
 
-const now = new Date(2026, 11, 23, 8);
-
-test('dates read like speech, in local time', () => {
-  assert.equal(dayName('2026-12-23', now), 'today');
-  assert.equal(dayName('2026-12-23', new Date(2026, 11, 23, 23, 59)), 'today');
-  assert.equal(dayName('2026-12-22', new Date(2026, 11, 23, 0, 1)), 'yesterday');
-  assert.equal(dayName('2026-12-20', now), 'Dec 20');
-  assert.equal(dayName('2025-12-20', now), 'Dec 20, 2025');
+test('the made date is a plain calendar date in local time', () => {
+  assert.equal(madeOn('2026-12-20'), 'Dec 20, 2026');
+  assert.equal(madeOn('2026-01-01'), 'Jan 1, 2026');
 });
 
-test('the date line drops an update that says nothing new', () => {
-  assert.equal(dateLine({ made: '2026-12-20', updated: '2026-12-23' }, now), 'Made Dec 20, updated today');
-  assert.equal(dateLine({ made: '2026-12-20', updated: '2026-12-20' }, now), 'Made Dec 20');
+test('stepping wraps around at both ends', () => {
+  assert.equal(step(2, 1, 3), 0);
+  assert.equal(step(0, -1, 3), 2);
 });
 
 test('every game has the full set of fields', () => {
   const isDay = (text) => /^\d{4}-\d{2}-\d{2}$/.test(text) && new Date(text).toISOString().startsWith(text);
   for (const game of GAMES) {
-    assert.deepEqual(Object.keys(game), ['name', 'title', 'description', 'url', 'cover', 'made', 'updated'], game.name);
+    assert.deepEqual(Object.keys(game), ['name', 'title', 'description', 'url', 'images', 'made'], game.name);
     assert.match(game.name, /^[A-Za-z0-9._-]+$/);
     assert.ok(game.title.trim(), `${game.name} has no title`);
     assert.ok(game.description.trim(), `${game.name} has no description`);
     assert.match(game.url, /^https:\/\/.+\/$/, `${game.name}: the url must be https and end with a slash`);
-    assert.ok(isDay(game.made) && isDay(game.updated), `${game.name} has a bad date`);
-    assert.ok(game.updated >= game.made, `${game.name} was updated before it was made`);
+    assert.ok(isDay(game.made), `${game.name} has a bad date`);
   }
   assert.equal(new Set(GAMES.map((game) => game.name)).size, GAMES.length, 'a game is listed twice');
 });
@@ -38,9 +32,9 @@ test('games are sorted newest first', () => {
   assert.deepEqual(made, made.toSorted().reverse());
 });
 
-test('every cover is a real file, and every file is a cover in use', () => {
+test('every picture is a real file, and every file is in use', () => {
   const files = readdirSync(new URL('../covers/', import.meta.url)).filter((file) => !file.startsWith('.'));
-  const used = GAMES.filter((game) => game.cover !== null).map((game) => game.cover);
+  const used = GAMES.flatMap((game) => game.images);
   assert.deepEqual(files.map((file) => `covers/${file}`).sort(), used.sort());
 });
 

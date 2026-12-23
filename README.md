@@ -17,10 +17,10 @@ Each game has these fields, and the array is sorted newest first:
 | `name` | The repo name. |
 | `title`, `description` | The words on the page. Titles up to 30 characters and descriptions up to 160 fit well. |
 | `url` | The live game, ending with a slash. |
-| `cover` | A file in `covers/`, or `null` to show the game's icon. `DESIGN.md` says what makes a good cover. |
-| `made`, `updated` | Plain dates, `YYYY-MM-DD`. |
+| `images` | Files in `covers/`: the cover first, then gameplay shots. An empty list shows the game's icon. |
+| `made` | The day the game was first made, `YYYY-MM-DD`. |
 
-`npm test` checks the fields, the order, and that `covers/` holds exactly the covers in use.
+`npm test` checks the fields, the order, and that `covers/` holds exactly the pictures in use.
 
 ## Files
 
@@ -29,10 +29,9 @@ Each game has these fields, and the array is sorted newest first:
 | `index.html` | Page layout. The block between the `assets` markers is written by `npm run stamp`. |
 | `styles.css` | All styles. Colors, type, and spacing come from the tokens at the top. |
 | `js/data/games.js` | The list of games. The ghp-app skill writes it. |
-| `js/main.js` | Draws the games. |
-| `js/games.js` | Decides how dates read. |
-| `js/shell.js` | The build label. |
-| `covers/` | One picture per game. |
+| `js/main.js` | The menu, the selected game, and its carousel. |
+| `js/games.js` | How dates read, and how lists wrap around. |
+| `covers/` | The pictures of every game. |
 | `fonts/` | Schibsted Grotesk, with its license. |
 | `manifest.webmanifest` | Name, colors, and icons for Add to Home Screen. |
 | `icons/` | `icon.svg` and the PNG icons made from it. |
@@ -65,4 +64,4 @@ bash ~/.agents/skills/ghp-app/scripts/publish.sh . --message "What changed, in p
 
 Use the script rather than `git push`. It stamps the file URLs, runs the tests, commits with your GitHub noreply email, and waits until the live site shows the new build.
 
-GitHub takes about a minute to publish. The app shows its build id at the bottom (for example "Build 3f9a2c1b"). When the phone shows the new id, it runs the new build. To skip the phone's 10-minute cache, open the live link with `?v=<build id>` on the end.
+GitHub takes about a minute to publish. To skip the phone's 10-minute cache, open the live link with `?v=<build id>` on the end.

@@ -2,43 +2,41 @@
 
 **Job:** I open this to see all the games and tap one to play.
 
-**Screen:** one. The newest game is featured. The others follow, newest first. The whole feature or card is one link, and it opens the game in the same tab.
+## Concept: a game select screen
 
-## Look: a gallery wall
+It works like a console's home menu, not like a web page of posts. The owner rejected two earlier versions: a flat yellow one ("kiddy") and a column of picture, headline, text, and button ("blog post type of view").
 
-The covers are the show, and the page is a quiet wall behind them.
+- **The show:** the selected game, large, with a carousel of its pictures, its title, one line, and Play.
+- **The menu:** one row per game, newest first, with a small picture, the title, and the day it was made. A tap on a row selects it. A tap on the selected row, on the big picture, or on Play opens the game.
+- **The room:** the selected game's first gameplay picture, blurred, fills the background. It is the only color in the interface, so any game fits.
+- **Nothing moves:** the show has a fixed place, and all descriptions share one cell as tall as the longest. A selection only cross-fades.
+- **Back from a game** shows that game again (the name is in the URL hash).
 
-- **Pictures:** nothing sits on a cover: no text, no gradient, no badge. So any cover works, wherever its hero stands.
-- **Type:** Schibsted Grotesk, a sturdy newspaper sans. Four sizes (14, 17, 24 and the featured title at 34 to 68 px) and two weights (400 and 700).
-- **Color:** cool gray `#e9edee` in light, deep slate `#182124` in dark. The one accent is red-orange `#cc3a18`, the color the heroes in the covers wear. Only the Play button and the mark use it.
-- **Shape:** one radius, 6 px. No borders and no shadows.
-- **Alignment:** the featured game's description starts on the center line of the page, where the right half of the grid starts.
-- **Motion:** a pressed game shrinks a little and its picture darkens at once. With reduced motion it only darkens. Nothing else moves.
-- **Mark:** an M whose middle stroke is a play triangle.
+## Layout
 
-Two rougher directions lost. A dark storefront put the title on the art, so it needed a gradient over every picture. A split screen with a huge fixed site name cropped the art and gave a third of the screen to a label.
+- **Portrait:** the show on top, the menu below. Three games fit on one 390x844 screen. Only the menu scrolls. On a phone shorter than 740 px, everything scrolls together.
+- **Landscape and wide:** the menu on the left, the show on the right, sized to fit the height. A phone on its side drops the description.
 
-## Grid
+## Carousel
 
-Every row is full, for any number of games, with CSS only.
+- The first picture is the cover. The others are actual gameplay.
+- Swipe, dots, and arrows with a mouse. It moves by itself every 4 seconds until someone touches it. With reduced motion it waits.
 
-- **Phone:** one column.
-- **600 px and wider:** two columns. With an odd count, the first card lies on its side across the row.
-- **1000 px and wider:** three columns. When the count does not divide by three, the newest cards take a row of two (or two rows of two). A single card lies on its side.
-- **Phone in landscape:** the featured cover and its words sit side by side.
+## Look
 
-## Covers
+- **Type:** Schibsted Grotesk. Sizes 14, 17, and one title size per layout. Weights 400, 700, 800.
+- **Color:** white on the dark room, and a white Play button. One dark theme, because the pictures light the screen.
+- **Mark:** an M whose middle stroke is a play triangle. The app icon has it on red-orange `#cc3a18`.
 
-- 16:9, 1600×900 WebP, a clean scene from the game with the hero large and clearly visible.
-- No title logo, no HUD, no buttons. The page prints the title.
-- On wide screens the featured cover loses about 13% at the top and 7% at the bottom. Keep the hero clear of both.
-- Name: `<game>-<first 8 hex of the file's sha256>.webp`, so a new cover gets a new URL.
-- A game with no cover shows its own icon on a soft enlargement of that icon.
+## Pictures
+
+16:9, 1600x900 WebP, named `<game>-<8 hex>.webp`, so a new picture gets a new URL. The rules for covers and gameplay shots are in the ghp-app skill, `references/games.md`. A game with no pictures shows its icon.
 
 ## Decisions (2026-12-23)
 
-- The list is a file in this repo. The page makes no network calls of its own to find games.
-- Sorted by when a game was made, so an update to an old game does not reorder the list. The date line shows the update.
-- The page scrolls as a document, so Back from a game returns to the same place.
+- The list is a file in this repo. The page makes no calls to find games.
+- Only the day a game was first made is shown, and it sets the order.
+- No build number on the page. `<meta name="build">` stays, because publishing needs it.
+- Pictures, not video clips.
 
 **Out of scope:** search, filters, play counts, accounts.

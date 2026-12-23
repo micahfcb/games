@@ -5,26 +5,40 @@ export const GAMES = [
     "title": "Destroy That Sea",
     "description": "Swim to the next city: dodge sharks, dive for treasure and pop sea animals in bubbles.",
     "url": "https://micahfcb.github.io/destroy-that-sea/",
-    "cover": "covers/destroy-that-sea-34d9d610.webp",
-    "made": "2026-12-22",
-    "updated": "2026-12-23"
+    "images": [
+      "covers/destroy-that-sea-34d9d610.webp",
+      "covers/destroy-that-sea-0b332e62.webp",
+      "covers/destroy-that-sea-64d68dd3.webp",
+      "covers/destroy-that-sea-0ebc1019.webp",
+      "covers/destroy-that-sea-c5be003e.webp"
+    ],
+    "made": "2026-12-22"
   },
   {
     "name": "orbit-outlaws",
     "title": "Orbit Outlaws",
     "description": "Space bumper cars: pick one of 8 cars, ram your rivals and stay in orbit across 12 arenas.",
     "url": "https://micahfcb.github.io/orbit-outlaws/",
-    "cover": "covers/orbit-outlaws-abb01518.webp",
-    "made": "2026-12-21",
-    "updated": "2026-12-22"
+    "images": [
+      "covers/orbit-outlaws-abb01518.webp",
+      "covers/orbit-outlaws-d03c9b17.webp",
+      "covers/orbit-outlaws-c896cb1d.webp",
+      "covers/orbit-outlaws-3d445d34.webp",
+      "covers/orbit-outlaws-74a00440.webp"
+    ],
+    "made": "2026-12-21"
   },
   {
     "name": "kick-him-in-the-face",
     "title": "Kick Him in the Face!",
     "description": "Kick, dodge and steer your way through a three-city soccer survival cup. Watch for trap shots and aircraft lasers!",
     "url": "https://micahfcb.github.io/kick-him-in-the-face/",
-    "cover": "covers/kick-him-in-the-face-6a41acae.webp",
-    "made": "2026-12-20",
-    "updated": "2026-12-21"
+    "images": [
+      "covers/kick-him-in-the-face-6a41acae.webp",
+      "covers/kick-him-in-the-face-dc568754.webp",
+      "covers/kick-him-in-the-face-402a4ea9.webp",
+      "covers/kick-him-in-the-face-d8e0d7c4.webp"
+    ],
+    "made": "2026-12-20"
   }
 ];
