@@ -1,6 +1,21 @@
 // Written by list-game.sh in the ghp-app skill, newest first. Publishing a game updates it.
 export const GAMES = [
   {
+    "name": "rocket-help",
+    "title": "Rocket Help",
+    "description": "Fly a little rocket to a burning planet, spray out the fires, outsmart the boss, and bring presents to the kids.",
+    "url": "https://micahfcb.github.io/rocket-help/",
+    "images": [
+      "covers/rocket-help-5e73f0ff.webp",
+      "covers/rocket-help-96faca47.webp",
+      "covers/rocket-help-5e3abd33.webp",
+      "covers/rocket-help-2d1e8827.webp",
+      "covers/rocket-help-3bafbb2f.webp",
+      "covers/rocket-help-a429d685.webp"
+    ],
+    "made": "2026-12-23"
+  },
+  {
     "name": "destroy-that-sea",
     "title": "Destroy That Sea",
     "description": "Swim to the next city: dodge sharks, dive for treasure and pop sea animals in bubbles.",
