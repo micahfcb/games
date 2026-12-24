@@ -9,7 +9,7 @@ export const GAMES = [
       "covers/rocket-help-5e73f0ff.webp",
       "covers/rocket-help-96faca47.webp",
       "covers/rocket-help-7d035639.webp",
-      "covers/rocket-help-2d1e8827.webp",
+      "covers/rocket-help-23a9bba5.webp",
       "covers/rocket-help-3bafbb2f.webp",
       "covers/rocket-help-a429d685.webp"
     ],
