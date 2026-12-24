@@ -10,7 +10,7 @@ export const GAMES = [
       "covers/rocket-help-96faca47.webp",
       "covers/rocket-help-7d035639.webp",
       "covers/rocket-help-23a9bba5.webp",
-      "covers/rocket-help-3bafbb2f.webp",
+      "covers/rocket-help-eef2d15c.webp",
       "covers/rocket-help-a38cbaaa.webp"
     ],
     "made": "2026-12-23"
