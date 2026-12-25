@@ -1,6 +1,20 @@
 // Written by list-game.sh in the ghp-app skill, newest first. Publishing a game updates it.
 export const GAMES = [
   {
+    "name": "save",
+    "title": "Save",
+    "description": "Chase the bad guys, grab them, and toss them into jail with a superhero tag team.",
+    "url": "https://micahfcb.github.io/save/",
+    "images": [
+      "covers/save-881c1be6.webp",
+      "covers/save-23be1398.webp",
+      "covers/save-2dd1dcd5.webp",
+      "covers/save-dd0beb5a.webp",
+      "covers/save-8ae66d37.webp"
+    ],
+    "made": "2026-12-24"
+  },
+  {
     "name": "rocket-help",
     "title": "Rocket Help",
     "description": "Fly a little rocket to a burning planet, spray out the fires, outsmart the boss, and bring presents to the kids.",
