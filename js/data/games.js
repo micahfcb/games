@@ -1,6 +1,20 @@
 // Written by list-game.sh in the ghp-app skill, newest first. Publishing a game updates it.
 export const GAMES = [
   {
+    "name": "team-swap",
+    "title": "Team Swap",
+    "description": "Swap soccer, NBA, or NFL team stickers two at a time until you crack the hidden order.",
+    "url": "https://micahfcb.github.io/team-swap/",
+    "images": [
+      "covers/team-swap-9b2a581a.webp",
+      "covers/team-swap-b5bae323.webp",
+      "covers/team-swap-179c1fe9.webp",
+      "covers/team-swap-f0048e38.webp",
+      "covers/team-swap-6f947d19.webp"
+    ],
+    "made": "2026-12-25"
+  },
+  {
     "name": "save",
     "title": "Save",
     "description": "Jump into nine artworks, outsmart the big bad guy in each one, toss him into jail, and watch him join your superhero team.",
