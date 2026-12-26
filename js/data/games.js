@@ -7,10 +7,10 @@ export const GAMES = [
     "url": "https://micahfcb.github.io/team-swap/",
     "images": [
       "covers/team-swap-9b2a581a.webp",
-      "covers/team-swap-b5bae323.webp",
-      "covers/team-swap-179c1fe9.webp",
-      "covers/team-swap-f0048e38.webp",
-      "covers/team-swap-6f947d19.webp"
+      "covers/team-swap-41dc5cd9.webp",
+      "covers/team-swap-5b73ea75.webp",
+      "covers/team-swap-f8780f24.webp",
+      "covers/team-swap-80d9beed.webp"
     ],
     "made": "2026-12-25"
   },
