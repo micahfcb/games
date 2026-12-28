@@ -10,7 +10,11 @@ export const GAMES = [
       "covers/monkey-getaway-e8af3f95.webp",
       "covers/monkey-getaway-977797ff.webp",
       "covers/monkey-getaway-0e8fdc1a.webp",
-      "covers/monkey-getaway-3b0fbdbe.webp"
+      "covers/monkey-getaway-3b0fbdbe.webp",
+      "covers/monkey-getaway-drawing-772e18c68d27e993.webp",
+      "covers/monkey-getaway-drawing-2c7e0722f5e05350.webp",
+      "covers/monkey-getaway-drawing-838060ef1e73423f.webp",
+      "covers/monkey-getaway-drawing-65038d62326be52a.webp"
     ],
     "made": "2026-12-28"
   },
