@@ -19,7 +19,7 @@ It works like a console's home menu, not like a web page of posts. The owner rej
 
 ## Carousel
 
-- The cover comes first, followed by gameplay. Original drawings and handwritten game ideas come last. Show the entire page at its natural proportions.
+- The cover comes first, followed by gameplay. Original drawings and handwritten game ideas come last. Show the entire page at its natural proportions. Close-ups come before the whole page, and the whole page is always the last picture. Fingers can zoom into every picture.
 - Swipe, dots, and arrows with a mouse. It moves by itself every 4 seconds until someone touches it. With reduced motion it waits.
 
 ## Look

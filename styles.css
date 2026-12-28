@@ -96,7 +96,7 @@ h1 { font-size: var(--size-body); font-weight: 700; line-height: 1.2; }
   overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
-  touch-action: pan-x pan-y;
+  touch-action: pan-x pan-y pinch-zoom;
   opacity: 0;
   visibility: hidden;
   transition: opacity var(--fade) linear, visibility 0s var(--fade);

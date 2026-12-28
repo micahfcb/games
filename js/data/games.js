@@ -40,7 +40,11 @@ export const GAMES = [
       "covers/rocket-help-c32ac4d2.webp",
       "covers/rocket-help-dbea5916.webp",
       "covers/rocket-help-eef2d15c.webp",
-      "covers/rocket-help-15074fab.webp"
+      "covers/rocket-help-15074fab.webp",
+      "covers/rocket-help-drawing-adfc79b11b7d9f01.webp",
+      "covers/rocket-help-drawing-92d24a896e743056.webp",
+      "covers/rocket-help-drawing-5217021c28cf8e51.webp",
+      "covers/rocket-help-drawing-7e19314d9b1e2e41.webp"
     ],
     "made": "2026-12-23"
   },
