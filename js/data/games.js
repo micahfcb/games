@@ -1,6 +1,20 @@
 // Written by list-game.sh in the ghp-app skill, newest first. Publishing a game updates it.
 export const GAMES = [
   {
+    "name": "monkey-getaway",
+    "title": "Monkey Getaway",
+    "description": "Swing a plushie monkey from vine to vine, throw slippery banana peels at monster trucks, and catch up with your friends.",
+    "url": "https://micahfcb.github.io/monkey-getaway/",
+    "images": [
+      "covers/monkey-getaway-b3e6c109.webp",
+      "covers/monkey-getaway-e8af3f95.webp",
+      "covers/monkey-getaway-977797ff.webp",
+      "covers/monkey-getaway-0e8fdc1a.webp",
+      "covers/monkey-getaway-3b0fbdbe.webp"
+    ],
+    "made": "2026-12-28"
+  },
+  {
     "name": "team-swap",
     "title": "Team Swap",
     "description": "Swap soccer, NBA, or NFL team stickers two at a time until you crack the hidden order.",
