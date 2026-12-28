@@ -19,7 +19,7 @@ It works like a console's home menu, not like a web page of posts. The owner rej
 
 ## Carousel
 
-- The first picture is the cover. The others are actual gameplay.
+- The cover comes first, followed by gameplay. Original drawings and handwritten game ideas come last. Show the entire page at its natural proportions.
 - Swipe, dots, and arrows with a mouse. It moves by itself every 4 seconds until someone touches it. With reduced motion it waits.
 
 ## Look
@@ -30,7 +30,7 @@ It works like a console's home menu, not like a web page of posts. The owner rej
 
 ## Pictures
 
-16:9, 1600x900 WebP, named `<game>-<8 hex>.webp`, so a new picture gets a new URL. The rules for covers and gameplay shots are in the ghp-app skill, `references/games.md`. A game with no pictures shows its icon.
+Drawings use `<game>-drawing-<16 hex>.webp`. Covers and gameplay shots are 16:9, 1600x900 WebP, named `<game>-<8 hex>.webp`, so a new picture gets a new URL. The rules for covers and gameplay shots are in the ghp-app skill, `references/games.md`. A game with no pictures shows its icon.
 
 ## Decisions (2026-12-23)
 

@@ -40,9 +40,12 @@ function makeView(game) {
   sources.forEach((src, i) => {
     const link = make('a', 'slide');
     link.href = game.url;
-    link.setAttribute('aria-label', `Play ${game.title}, picture ${i + 1} of ${sources.length}`);
+    const drawing = src.startsWith(`covers/${game.name}-drawing-`);
+    const label = drawing ? 'original drawing' : 'picture';
+    link.setAttribute('aria-label', `Play ${game.title}, ${label} ${i + 1} of ${sources.length}`);
     if (i) link.tabIndex = -1; // One Tab stop per game. The dots reach the other pictures.
     const img = picture(src, game.images.length ? '' : 'icon');
+    if (drawing) img.classList.add('drawing');
     img.onerror = () => img.remove();
     link.append(img);
     track.append(link);

@@ -17,14 +17,15 @@ export const GAMES = [
   {
     "name": "save",
     "title": "Save",
-    "description": "Jump into nine artworks, outsmart the big bad guy in each one, toss him into jail, and watch him join your superhero team.",
+    "description": "Leap into 100 works of art, solve each boss’s puzzle, toss them in jail and recruit them to your superhero team.",
     "url": "https://micahfcb.github.io/save/",
     "images": [
       "covers/save-7b510584.webp",
       "covers/save-884e04c4.webp",
       "covers/save-d573ab49.webp",
       "covers/save-1db6457f.webp",
-      "covers/save-0e49d43b.webp"
+      "covers/save-0e49d43b.webp",
+      "covers/save-drawing-84d305ccdaa1fea0.webp"
     ],
     "made": "2026-12-24"
   },

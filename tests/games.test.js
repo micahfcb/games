@@ -42,3 +42,15 @@ test('the data file keeps the shape that the publishing script writes', () => {
   const source = readFileSync(new URL('../js/data/games.js', import.meta.url), 'utf8');
   assert.match(source, /^(\/\/.*\n)+export const GAMES = \[[\s\S]*\];\n?$/);
 });
+
+test('original artwork follows gameplay and each image appears once', () => {
+  for (const { name, images } of GAMES) {
+    assert.equal(new Set(images).size, images.length, name);
+    let found = false;
+    for (const image of images) {
+      const drawing = image.startsWith(`covers/${name}-drawing-`);
+      assert.ok(!found || drawing, `${name} has a screenshot after a drawing`);
+      found ||= drawing;
+    }
+  }
+});
