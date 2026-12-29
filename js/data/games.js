@@ -102,9 +102,11 @@ export const GAMES = [
     "url": "https://micahfcb.github.io/kick-him-in-the-face/",
     "images": [
       "covers/kick-him-in-the-face-6a41acae.webp",
-      "covers/kick-him-in-the-face-dc568754.webp",
-      "covers/kick-him-in-the-face-402a4ea9.webp",
-      "covers/kick-him-in-the-face-d8e0d7c4.webp"
+      "covers/kick-him-in-the-face-3e08aaa0.webp",
+      "covers/kick-him-in-the-face-c3dbf271.webp",
+      "covers/kick-him-in-the-face-da94a444.webp",
+      "covers/kick-him-in-the-face-c1c8d7d1.webp",
+      "covers/kick-him-in-the-face-a32e0b6f.webp"
     ],
     "made": "2026-12-20"
   }
