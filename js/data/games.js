@@ -3,7 +3,7 @@ export const GAMES = [
   {
     "name": "monkey-getaway",
     "title": "Monkey Getaway",
-    "description": "Swing a plushie monkey from vine to vine, throw slippery banana peels at monster trucks, and catch up with your friends.",
+    "description": "Swing a plushie monkey through the jungle, dodge what comes, and catch your friends one by one.",
     "url": "https://micahfcb.github.io/monkey-getaway/",
     "images": [
       "covers/monkey-getaway-b3e6c109.webp",
