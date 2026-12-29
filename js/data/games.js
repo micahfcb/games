@@ -73,11 +73,11 @@ export const GAMES = [
     "description": "Swim to the next city: dodge sharks, dive for treasure and pop sea animals in bubbles.",
     "url": "https://micahfcb.github.io/destroy-that-sea/",
     "images": [
-      "covers/destroy-that-sea-34d9d610.webp",
-      "covers/destroy-that-sea-0b332e62.webp",
-      "covers/destroy-that-sea-64d68dd3.webp",
-      "covers/destroy-that-sea-0ebc1019.webp",
-      "covers/destroy-that-sea-c5be003e.webp"
+      "covers/destroy-that-sea-4e363138.webp",
+      "covers/destroy-that-sea-2cb3037f.webp",
+      "covers/destroy-that-sea-eaac0e2e.webp",
+      "covers/destroy-that-sea-7e89276c.webp",
+      "covers/destroy-that-sea-5e5a2619.webp"
     ],
     "made": "2026-12-22"
   },
