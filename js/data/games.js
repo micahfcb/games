@@ -15,7 +15,8 @@ export const GAMES = [
       "covers/clay-cup-a3e1107d.webp",
       "covers/clay-cup-4ffbd5a7.webp",
       "covers/clay-cup-b1b27b33.webp",
-      "covers/clay-cup-05c6e670.webp"
+      "covers/clay-cup-05c6e670.webp",
+      "covers/clay-cup-1febb497.webp"
     ],
     "made": "2027-01-01"
   },
