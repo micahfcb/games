@@ -11,12 +11,13 @@ export const GAMES = [
       "covers/clay-cup-30387881.webp",
       "covers/clay-cup-765e9538.webp",
       "covers/clay-cup-883af16d.webp",
-      "covers/clay-cup-e07f8b0a.webp",
-      "covers/clay-cup-a3e1107d.webp",
+      "covers/clay-cup-11492424.webp",
+      "covers/clay-cup-d6c6d807.webp",
       "covers/clay-cup-4ffbd5a7.webp",
-      "covers/clay-cup-b1b27b33.webp",
+      "covers/clay-cup-8dc3f577.webp",
       "covers/clay-cup-05c6e670.webp",
-      "covers/clay-cup-1febb497.webp"
+      "covers/clay-cup-1febb497.webp",
+      "covers/clay-cup-ea52e9d9.webp"
     ],
     "made": "2027-01-01"
   },
