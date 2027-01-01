@@ -6,7 +6,7 @@ export const GAMES = [
     "description": "Pick your soccer club and play chess, checkers, dominoes, mancala, ludo and more on clay soccer grounds, against the computer or a friend.",
     "url": "https://micahfcb.github.io/clay-cup/",
     "images": [
-      "covers/clay-cup-4f559982.webp",
+      "covers/clay-cup-1b52c41d.webp",
       "covers/clay-cup-d4dc3c46.webp",
       "covers/clay-cup-52d10547.webp",
       "covers/clay-cup-765e9538.webp",
