@@ -1,6 +1,20 @@
 // Written by list-game.sh in the ghp-app skill, newest first. Publishing a game updates it.
 export const GAMES = [
   {
+    "name": "clay-cup",
+    "title": "Clay Cup",
+    "description": "Pick your soccer club and play checkers on a clay street court, against the computer or a friend.",
+    "url": "https://micahfcb.github.io/clay-cup/",
+    "images": [
+      "covers/clay-cup-4f559982.webp",
+      "covers/clay-cup-883af16d.webp",
+      "covers/clay-cup-30387881.webp",
+      "covers/clay-cup-765e9538.webp",
+      "covers/clay-cup-c2782cbe.webp"
+    ],
+    "made": "2027-01-01"
+  },
+  {
     "name": "monkey-getaway",
     "title": "Monkey Getaway",
     "description": "Swing a plushie monkey through the jungle, dodge what comes, and catch your friends one by one.",
