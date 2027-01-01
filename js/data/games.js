@@ -7,17 +7,18 @@ export const GAMES = [
     "url": "https://micahfcb.github.io/clay-cup/",
     "images": [
       "covers/clay-cup-4f559982.webp",
-      "covers/clay-cup-d32f12f4.webp",
-      "covers/clay-cup-30387881.webp",
+      "covers/clay-cup-d4dc3c46.webp",
+      "covers/clay-cup-52d10547.webp",
       "covers/clay-cup-765e9538.webp",
       "covers/clay-cup-883af16d.webp",
       "covers/clay-cup-11492424.webp",
       "covers/clay-cup-d6c6d807.webp",
-      "covers/clay-cup-4ffbd5a7.webp",
+      "covers/clay-cup-82c39d00.webp",
       "covers/clay-cup-8dc3f577.webp",
-      "covers/clay-cup-05c6e670.webp",
+      "covers/clay-cup-ea1d72e5.webp",
       "covers/clay-cup-1febb497.webp",
-      "covers/clay-cup-ea52e9d9.webp"
+      "covers/clay-cup-ea52e9d9.webp",
+      "covers/clay-cup-1e49f873.webp"
     ],
     "made": "2027-01-01"
   },
